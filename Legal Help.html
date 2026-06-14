@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitution Companion | India</title>
+    <meta name="description" content="Learn about the Indian Constitution, Preamble, Fundamental Rights, and analyze your legal case.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="ashoka-wheel-small">☸</span> Constitution Companion
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#preamble">Preamble</a></li>
+            <li><a href="#rights">Rights</a></li>
+            <li><a href="#analyzer">Case Analyzer</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Our Own Indian Constitution</h1>
+            <p class="subtitle">Discover the supreme law of India that ensures justice, liberty, equality, and fraternity for all citizens.</p>
+            <a href="#analyzer" class="btn primary-btn">Analyze Legal Case</a>
+        </div>
+        <div class="hero-graphics">
+            <div class="ashoka-chakra">☸</div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="section-header">
+                <h2>The Foundation of Our Democracy</h2>
+            </div>
+            <div class="cards-container">
+                <div class="card glass">
+                    <h3>What is it?</h3>
+                    <p>The Indian Constitution is the supreme law of India. It lays down the framework defining fundamental political principles, procedures, powers, and duties of government institutions.</p>
+                </div>
+                <div class="card glass">
+                    <h3>When was it adopted?</h3>
+                    <p>It was adopted by the Constituent Assembly on <strong>26 November 1949</strong>, and came into effect on <strong>26 January 1950</strong>.</p>
+                </div>
+                <div class="card glass">
+                    <h3>Who wrote it?</h3>
+                    <p><strong>Dr. B.R. Ambedkar</strong>, known as the chief architect of the Indian Constitution, chaired the Drafting Committee.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="preamble" class="section tricolor-bg">
+            <div class="section-inner">
+                <h2>The Preamble</h2>
+                <p class="lead-text">The soul of the Constitution, declaring India to be a Sovereign Socialist Secular Democratic Republic.</p>
+                <div class="pillars">
+                    <div class="pillar">
+                        <h4>Justice</h4>
+                        <p>Social, economic and political.</p>
+                    </div>
+                    <div class="pillar">
+                        <h4>Liberty</h4>
+                        <p>Of thought, expression, belief, faith and worship.</p>
+                    </div>
+                    <div class="pillar">
+                        <h4>Equality</h4>
+                        <p>Of status and of opportunity.</p>
+                    </div>
+                    <div class="pillar">
+                        <h4>Fraternity</h4>
+                        <p>Assuring the dignity of the individual and the unity and integrity of the Nation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rights" class="section">
+            <h2>Fundamental Rights & Duties</h2>
+            <div class="split-layout">
+                <div class="rights-list content-box">
+                    <h3>Six Fundamental Rights</h3>
+                    <ul>
+                        <li><strong>Right to Equality:</strong> Equal protection before the law.</li>
+                        <li><strong>Right to Freedom:</strong> Speech, expression, and movement.</li>
+                        <li><strong>Right against Exploitation:</strong> Prohibition of human trafficking and child labor.</li>
+                        <li><strong>Right to Freedom of Religion:</strong> Freedom to practice any religion.</li>
+                        <li><strong>Cultural and Educational Rights:</strong> Protection of minorities' interests.</li>
+                        <li><strong>Right to Constitutional Remedies:</strong> Right to approach courts to enforce rights.</li>
+                    </ul>
+                </div>
+                <div class="duties-list content-box">
+                    <h3>Fundamental Duties</h3>
+                    <p>While rights protect citizens, duties ensure we contribute to a united, fair, and harmonious nation. Some key duties include:</p>
+                    <ul>
+                        <li>Abiding by the Constitution and respecting its ideals.</li>
+                        <li>Cherishing the noble ideals of our freedom struggle.</li>
+                        <li>Upholding and protecting the sovereignty, unity, and integrity of India.</li>
+                        <li>Promoting harmony and the spirit of common brotherhood.</li>
+                        <li>Protecting the natural environment.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="analyzer" class="section analyzer-section">
+            <h2>Legal Case Analyzer</h2>
+            <p>Describe your situation below, and our AI-assisted tool will analyze your constitutional rights and legal standing.</p>
+            
+            <div class="analyzer-container glass-dark">
+                <form id="case-form">
+                    <div class="input-group">
+                        <label for="claim1">CLAIM 1:</label>
+                        <input type="text" id="claim1" class="form-input" placeholder="Enter claim 1..." required>
+                    </div>
+                    <div class="input-group">
+                        <label for="claim2">CLAIM 2:</label>
+                        <input type="text" id="claim2" class="form-input" placeholder="Enter claim 2...">
+                    </div>
+                    <div class="input-group">
+                        <label for="claim3">CLAIM 3:</label>
+                        <input type="text" id="claim3" class="form-input" placeholder="Enter claim 3...">
+                    </div>
+                    <button type="submit" class="btn secondary-btn" id="analyze-btn">
+                        <span class="btn-text">LEGAL ADVICE</span>
+                        <span class="loader hidden"></span>
+                    </button>
+                </form>
+                
+                <div id="CLAIM-output" class="result-box hidden">
+                    <div id="result-content"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-chakra">☸</div>
+            <p>The Constitution makes India a better and safer country for everyone, binding our diverse nation with the threads of justice, liberty, equality, and fraternity.</p>
+            <p class="copyright">&copy; 2026 Constitution Companion. Empowering Indian Citizens.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
